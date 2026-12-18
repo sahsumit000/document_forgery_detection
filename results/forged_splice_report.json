@@ -1,0 +1,31 @@
+{
+  "file": "samples/forged_splice.jpg",
+  "risk_score": 68.0,
+  "verdict": "SUSPICIOUS",
+  "scores": {
+    "ela": 13.4,
+    "copy_move": 19.0,
+    "noise": 100.0,
+    "metadata": 10.0
+  },
+  "metadata_findings": [
+    "No EXIF metadata (stripped or re-saved image) - common after editing, but also after sharing apps"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "ela": {
+        "score": 13.4,
+        "details": "5 of 1240 blocks recompress abnormally"
+      },
+      "copy_move": {
+        "score": 19.0,
+        "details": "best displacement cluster has only 19 matches"
+      },
+      "noise": {
+        "score": 100.0,
+        "details": "12 of 1240 blocks have inconsistent noise"
+      }
+    }
+  ]
+}

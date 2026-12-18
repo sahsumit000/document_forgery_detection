@@ -1,0 +1,31 @@
+{
+  "file": "samples/genuine.jpg",
+  "risk_score": 43.2,
+  "verdict": "POSSIBLY TAMPERED - manual review advised",
+  "scores": {
+    "ela": 13.4,
+    "copy_move": 18.0,
+    "noise": 60.5,
+    "metadata": 10.0
+  },
+  "metadata_findings": [
+    "No EXIF metadata (stripped or re-saved image) - common after editing, but also after sharing apps"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "ela": {
+        "score": 13.4,
+        "details": "5 of 1240 blocks recompress abnormally"
+      },
+      "copy_move": {
+        "score": 18.0,
+        "details": "best displacement cluster has only 18 matches"
+      },
+      "noise": {
+        "score": 60.5,
+        "details": "6 of 1240 blocks have inconsistent noise"
+      }
+    }
+  ]
+}

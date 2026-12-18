@@ -1,0 +1,6 @@
+numpy>=1.24
+opencv-python-headless>=4.8
+Pillow>=10.1
+pypdf>=4.0
+pymupdf>=1.23
+streamlit>=1.30   # only needed for app.py (web UI)

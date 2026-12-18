@@ -1,0 +1,31 @@
+{
+  "file": "samples/forged_copymove.jpg",
+  "risk_score": 73.6,
+  "verdict": "LIKELY FORGED",
+  "scores": {
+    "ela": 0.0,
+    "copy_move": 100.0,
+    "noise": 60.5,
+    "metadata": 10.0
+  },
+  "metadata_findings": [
+    "No EXIF metadata (stripped or re-saved image) - common after editing, but also after sharing apps"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "ela": {
+        "score": 0.0,
+        "details": "0 of 1240 blocks recompress abnormally"
+      },
+      "copy_move": {
+        "score": 100.0,
+        "details": "54 keypoint pairs share displacement ~(492, 12) px"
+      },
+      "noise": {
+        "score": 60.5,
+        "details": "6 of 1240 blocks have inconsistent noise"
+      }
+    }
+  ]
+}
